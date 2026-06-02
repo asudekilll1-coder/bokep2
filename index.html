@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Video Cuan</title>
+    <style>
+        /* Reset & Base */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            background-image: linear-gradient(135deg, #121212 0%, #1e1e2f 100%);
+            color: #e0e0e0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        /* Container Utama dengan Border & Glow */
+        .container {
+            max-width: 650px;
+            margin: 0 auto;
+            background-color: #1e1e2f;
+            padding: 30px;
+            border-radius: 15px;
+            border: 2px solid #FFD700; /* Border Emas */
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.2); /* Efek glow emas */
+        }
+
+        h1 {
+            text-align: center;
+            color: #FFD700;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 8px rgba(255, 215, 0, 0.4);
+        }
+
+        /* Tombol Link CUAN */
+        .cuan-link {
+            display: block;
+            text-align: center;
+            font-size: 1.8em;
+            font-weight: 900;
+            color: #1e1e2f;
+            background: linear-gradient(45deg, #FFD700, #FFA500);
+            text-decoration: none;
+            padding: 15px 20px;
+            margin: 20px 0 30px 0;
+            border-radius: 10px;
+            border: 3px solid #ffffff; /* Border putih tebal */
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .cuan-link:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 6px 20px rgba(255, 215, 0, 0.6);
+            background: linear-gradient(45deg, #FFA500, #FFD700);
+        }
+
+        /* Styling List Video */
+        ol {
+            list-style: none; /* Hilangkan angka default */
+            counter-reset: video-counter;
+            padding-left: 0;
+        }
+
+        li {
+            counter-increment: video-counter;
+            background-color: #2a2a3a;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            border: 1px solid #444; /* Border tipis list */
+            border-left: 5px solid #FFA500; /* Border aksen kiri */
+            padding: 15px 15px 15px 60px; /* Ruang untuk angka custom */
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        /* Efek Hover List */
+        li:hover {
+            background-color: #353545;
+            border-color: #FFD700; /* Border berubah emas saat hover */
+            border-left-color: #FFD700;
+            transform: translateX(5px); /* Sedikit geser ke kanan */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        /* Custom Angka Urut */
+        li::before {
+            content: counter(video-counter);
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #FFA500;
+            color: #1e1e2f;
+            font-weight: bold;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid #FFD700; /* Border lingkaran angka */
+            box-shadow: 0 0 5px rgba(255, 215, 0, 0.3);
+        }
+
+        /* Link Video */
+        a.video-link {
+            color: #e0e0e0;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.05em;
+            transition: color 0.3s ease;
+        }
+
+        a.video-link:hover {
+            color: #FFD700; /* Teks berubah emas saat hover */
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎬 List Video Cuan</h1>
+        
+        <!-- Judul Link Cuan -->
+        <a href="https://koinads.site/pasticuan" class="cuan-link" target="_blank" rel="noopener noreferrer">🚀 CUAN 🚀</a>
+
+        <!-- Daftar Video -->
+        <ol>
+            <li><a class="video-link" href="https://videy.co/v/?id=lZTnYKTt1" target="_blank" rel="noopener noreferrer">Video 1</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=wNA6lyYP1" target="_blank" rel="noopener noreferrer">Video 2</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=mceRVTy41" target="_blank" rel="noopener noreferrer">Video 3</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=BiUDLxyK1" target="_blank" rel="noopener noreferrer">Video 4</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=waMJQvf21" target="_blank" rel="noopener noreferrer">Video 5</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=jkvhaoZw1" target="_blank" rel="noopener noreferrer">Video 6</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=kVwRprfZ1" target="_blank" rel="noopener noreferrer">Video 7</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=hnyqTC6l1" target="_blank" rel="noopener noreferrer">Video 8</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=6XzIaCTr1" target="_blank" rel="noopener noreferrer">Video 9</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=QR1KTCha1" target="_blank" rel="noopener noreferrer">Video 10</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=uv3C07mA1" target="_blank" rel="noopener noreferrer">Video 11</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=ujXsNr4H1" target="_blank" rel="noopener noreferrer">Video 12</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=nGL6Lohd1" target="_blank" rel="noopener noreferrer">Video 13</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=0P60hw4Z1" target="_blank" rel="noopener noreferrer">Video 14</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=i0FiNdeD1" target="_blank" rel="noopener noreferrer">Video 15</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=iDzECyeg1" target="_blank" rel="noopener noreferrer">Video 16</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=zhB5NRpg1" target="_blank" rel="noopener noreferrer">Video 17</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=qE3UBS6o1" target="_blank" rel="noopener noreferrer">Video 18</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=lel4NiJU1" target="_blank" rel="noopener noreferrer">Video 19</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=Ay4W1cdN1" target="_blank" rel="noopener noreferrer">Video 20</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=Wh2l1zyE1" target="_blank" rel="noopener noreferrer">Video 21</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=D3cpAu7u1" target="_blank" rel="noopener noreferrer">Video 22</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=dVoXOqlu1" target="_blank" rel="noopener noreferrer">Video 23</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=BOmYYRty1" target="_blank" rel="noopener noreferrer">Video 24</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=oTigxiZO1" target="_blank" rel="noopener noreferrer">Video 25</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=UY6oNMHV1" target="_blank" rel="noopener noreferrer">Video 26</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=K4pU7ZGe1" target="_blank" rel="noopener noreferrer">Video 27</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=WWgxWzr21" target="_blank" rel="noopener noreferrer">Video 28</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=mAnCNS1f1" target="_blank" rel="noopener noreferrer">Video 29</a></li>
+            <li><a class="video-link" href="https://videy.co/v/?id=4PBlGna61" target="_blank" rel="noopener noreferrer">Video 30</a></li>
+        </ol>
+    </div>
+
+</body>
+</html>
